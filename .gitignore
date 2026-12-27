@@ -1,0 +1,7 @@
+build/
+islandstretch.apk
+islandstretch.apk.idsig
+*.apk
+*.idsig
+debug.jks
+*.keystore
